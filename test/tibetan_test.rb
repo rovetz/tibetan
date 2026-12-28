@@ -75,6 +75,7 @@ class TibetanTest < Minitest::Test
     assert_equal "_", Tibetan.t(" ")
     # 1. the syllabic boundary marker is represented by a hyphen in proper names and by a space in other words
     assert_equal " ", Tibetan.t("་")
+    assert_equal "yang /", Tibetan.t("ཡང\u0F0C།")
     # 2. Transcribe a centered point ( ・) indicating a space with a space.
     assert_equal " ", Tibetan.t("・")
     assert_equal "'ba' bsdhod bhas brtsams/", Tibetan.t("འབའ・བསྡྷོད་བྷས་བརྩམས།")

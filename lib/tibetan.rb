@@ -30,6 +30,7 @@ module Tibetan
     "༳" => "9.5",
     # Punctuation:
     "་" => " ",
+    "༌" => " ", # U+0F0C, non-breaking tsheg
     " " => "_",
     # Phrase Delimiting Marks
     "།" => "/",
